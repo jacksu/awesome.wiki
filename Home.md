@@ -4,6 +4,12 @@
 
 ![](http://wj1s.farbox.com/%E5%BF%83%E5%BE%97%E4%BD%93%E4%BC%9A/_image/learning-without-teacher/07-14-05.png)
 
-2 书本有两种
+2 网状联结结构,是指计算机的技术没有一个线性的学习路线，所有的知识和技术都是一个网状中的节点，之间相互连接（这也是为什么刚入行的人很纠结的原因，东西太多，不知道学什么，与校园中的熟悉的明确的线性学习路径不一样），这就造成了一开始学东西很难很慢，越学越快的原因，因为之后大部分新技术的学习只是与自己的知识网中的其他已知节点之间建立关联即可。
+
+![](http://wj1s.farbox.com/%E5%BF%83%E5%BE%97%E4%BD%93%E4%BC%9A/_image/learning-without-teacher/07-14-20.png)
+
+3 书分为两种，一种是提供资讯/信息（known）的，一种是帮助你理解（understand）信息的
+
+4 建立自己的知识图谱
 
 [大数据](https://github.com/jacksu/awesome/wiki/%E5%A4%A7%E6%95%B0%E6%8D%AE)
